@@ -2,25 +2,25 @@
 
 ## Frontend Design Work
 
-Building, designing, or modifying any UI, webpage, or visual layout — invoke `frontend-design` skill before writing code or making design decisions.
+Build, design, modify any UI, webpage, visual layout — invoke `frontend-design` skill before writing code or making design decisions.
 
 ---
 
 ## Design Guardrails
 
-Apply to all visual and written output:
+Apply all visual, written output:
 
 **Avoid:**
 - Generic AI aesthetics: Inter, Roboto, Arial, system fonts as primary typefaces
 - Purple gradients on white backgrounds
-- Predictable double-column layouts and cookie-cutter component patterns
+- Predictable double-column layouts, cookie-cutter component patterns
 - Corporate buzzword copy ("leverage scalable ecosystems", "game-changing outcomes")
 - Em dash overuse as structure crutch
 - Green checkmark emoji lists
 - Formulaic hooks followed by 3–4 bullets followed by engagement question
 - Filler words: "delve", "rich tapestry", "navigate"
 
-**Goal:** Every design and copy choice specific to Bhangra culture — energy, color, movement, community. Not generic template dressed in ethnic motifs.
+**Goal:** Every design, copy choice specific to Bhangra culture — energy, color, movement, community. Not generic template dressed in ethnic motifs.
 
 ---
 

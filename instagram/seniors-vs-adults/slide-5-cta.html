@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slide 5</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+  :root {
+    --black: #0f0e0c; --amber: #f5a623; --cream: #faf6f0;
+    --font-display: 'Syne', sans-serif; --font-body: 'Plus Jakarta Sans', sans-serif;
+  }
+  .slide { width: 1080px; height: 1080px; position: relative; background: var(--black); font-family: var(--font-body); overflow: hidden; }
+  .wordmark { position: absolute; top: 56px; left: 64px; font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--cream); }
+  .page { position: absolute; top: 56px; right: 64px; font-size: 20px; font-weight: 700; color: rgba(250,246,240,0.5); letter-spacing: 0.1em; }
+
+  .center { position: absolute; left: 64px; right: 64px; top: 50%; transform: translateY(-58%); text-align: center; }
+  .eyebrow { font-size: 20px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--amber); margin-bottom: 24px; }
+  h2 { font-family: var(--font-display); font-weight: 800; color: var(--cream); font-size: 84px; line-height: 1.02; letter-spacing: -0.01em; }
+  .sub { margin-top: 26px; font-size: 30px; font-weight: 400; color: rgba(250,246,240,0.7); }
+
+  .cta {
+    display: inline-flex; align-items: center; gap: 14px; margin-top: 54px;
+    background: var(--amber); color: var(--black); font-family: var(--font-display); font-weight: 800;
+    font-size: 32px; padding: 24px 48px; border-radius: 4px; letter-spacing: -0.01em;
+  }
+
+  .contact { margin-top: 40px; font-size: 22px; font-weight: 600; color: rgba(250,246,240,0.55); letter-spacing: 0.02em; }
+  .contact span { color: rgba(250,246,240,0.3); margin: 0 10px; }
+
+  .rungs-outro {
+    position: absolute; left: 0; right: 0; bottom: 90px; display: flex; justify-content: center; gap: 18px;
+  }
+  .rungs-outro .rung { width: 44px; height: 10px; border-radius: 3px; background: var(--amber); }
+  .rungs-outro .rung:nth-child(1) { opacity: 0.15; }
+  .rungs-outro .rung:nth-child(2) { opacity: 0.35; }
+  .rungs-outro .rung:nth-child(3) { opacity: 0.6; }
+  .rungs-outro .rung:nth-child(4) { opacity: 0.85; }
+  .rungs-outro .rung:nth-child(5) { opacity: 1; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="wordmark">KC BHANGRA</div>
+    <div class="page">5 / 5</div>
+    <div class="center">
+      <p class="eyebrow">Still have questions?</p>
+      <h2>Come find out<br>for yourself.</h2>
+      <p class="sub">First class is free, either way.</p>
+      <div class="cta">kcbhangra.com</div>
+      <p class="contact">@kcbhangra<span>&middot;</span>646.421.9634</p>
+    </div>
+    <div class="rungs-outro"><div class="rung"></div><div class="rung"></div><div class="rung"></div><div class="rung"></div><div class="rung"></div></div>
+  </div>
+</body>
+</html>

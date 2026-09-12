@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slide 3</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+  :root {
+    --black: #0f0e0c; --amber: #f5a623; --cream: #faf6f0;
+    --font-display: 'Syne', sans-serif; --font-body: 'Plus Jakarta Sans', sans-serif;
+  }
+  .slide { width: 1080px; height: 1080px; position: relative; background: var(--black); font-family: var(--font-body); overflow: hidden; }
+  .bg { position: absolute; inset: 0; }
+  .bg img { width: 100%; height: 100%; object-fit: cover; object-position: 68% 40%; filter: brightness(0.82) saturate(0.95); }
+  .bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,14,12,0.1) 0%, rgba(15,14,12,0.25) 40%, rgba(15,14,12,0.96) 86%); }
+  .wordmark { position: absolute; top: 56px; left: 64px; z-index: 2; font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--cream); }
+  .page { position: absolute; top: 56px; right: 64px; z-index: 2; font-size: 20px; font-weight: 700; color: rgba(250,246,240,0.6); letter-spacing: 0.1em; }
+  .content { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 64px 78px; z-index: 2; }
+  .eyebrow { font-size: 20px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--amber); margin-bottom: 18px; }
+  h2 { font-family: var(--font-display); font-weight: 800; color: var(--cream); font-size: 76px; line-height: 1; letter-spacing: -0.01em; margin-bottom: 30px; }
+  .rungs { display: flex; gap: 12px; align-items: center; margin-bottom: 34px; }
+  .rungs .rail { flex: 1; height: 3px; background: rgba(250,246,240,0.25); }
+  .rungs .rung { width: 30px; height: 8px; border-radius: 2px; background: var(--amber); flex-shrink: 0; }
+  ul { list-style: none; }
+  li { font-size: 30px; font-weight: 500; color: var(--cream); line-height: 1.5; padding-left: 30px; position: relative; }
+  li::before { content: ''; position: absolute; left: 0; top: 17px; width: 14px; height: 4px; background: var(--amber); border-radius: 2px; }
+  .caption { margin-top: 32px; font-size: 22px; font-weight: 400; font-style: italic; color: rgba(250,246,240,0.6); max-width: 700px; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="bg"><img src="img/seniors.jpg" alt=""></div>
+    <div class="wordmark">KC BHANGRA</div>
+    <div class="page">3 / 5</div>
+    <div class="content">
+      <p class="eyebrow">Seniors class, 50+</p>
+      <h2>Same spirit.<br>Easier pace.</h2>
+      <div class="rungs"><div class="rung"></div><div class="rail"></div><div class="rung"></div><div class="rail"></div><div class="rung"></div></div>
+      <ul>
+        <li>Ladder and agility drills, slowed way down</li>
+        <li>Built for fun and movement, not intensity</li>
+        <li>No experience needed, no pressure</li>
+        <li>Free for 8 weeks, Tuesdays at 7 PM</li>
+      </ul>
+      <p class="caption">You don't need rhythm. You just need to show up.</p>
+    </div>
+  </div>
+</body>
+</html>

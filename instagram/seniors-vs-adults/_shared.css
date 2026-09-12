@@ -1,0 +1,15 @@
+/* Shared tokens + components for the Seniors vs Adults carousel. Reference only — each slide inlines what it needs. */
+:root {
+  --black: #0f0e0c;
+  --amber: #f5a623;
+  --cream: #faf6f0;
+  --muted-c: rgba(250,246,240,0.6);
+  --muted-b: rgba(15,14,12,0.55);
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Ladder-rung divider: mimics the agility ladder used in both classes. */
+.rungs { display: flex; gap: 14px; align-items: center; }
+.rungs .rail { flex: 1; height: 3px; background: currentColor; opacity: 0.35; }
+.rungs .rung { width: 34px; height: 8px; border-radius: 2px; background: var(--amber); flex-shrink: 0; }
