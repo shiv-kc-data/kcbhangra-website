@@ -134,8 +134,8 @@ Max 6 hex values. No purple. No gradients. No color drift.
 - No auto-renewals. One payment per session per student.
 
 ### Current sessions
-- Fall 2026 (active enrollment)
-- Spring 2027 (waitlist)
+- Spring 2027: starts April 2027, exact dates TBA (waitlist open)
+- Fall 2026: complete (Sep 6 to Nov 15, 2026)
 
 ---
 
@@ -243,7 +243,7 @@ Logo/photo assets: placeholders for now. Real assets to be added.
 - No Tailwind, no frameworks, no build step
 - Fonts via Google Fonts CDN
 - Forms via Formspree (free tier)
-- Hosting target: Hostinger Premium (~$43/yr)
+- Hosting: GitHub Pages (custom domain kcbhangra.com via CNAME). `_config.yml` keeps internal files off the live site.
 - Domain: kcbhangra.com (not yet purchased)
 
 ---

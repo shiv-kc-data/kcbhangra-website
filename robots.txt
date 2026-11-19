@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/waivers/
+
+Sitemap: https://kcbhangra.com/sitemap.xml

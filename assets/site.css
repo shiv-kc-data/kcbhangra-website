@@ -170,3 +170,21 @@ img { display: block; max-width: 100%; }
 .form-group select { cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none'%3E%3Cpath d='M1 1l4 4 4-4' stroke='rgba(250,246,240,0.4)' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; }
 
 .form-group select option { background: var(--black-warm); color: var(--cream); }
+
+/* ─── SUBPAGE FOOTER STRIP ─── */
+.footer-strip {
+  max-width: 1200px; margin: 0 auto 1.75rem; padding-bottom: 1.75rem;
+  border-bottom: 1px solid rgba(250,246,240,0.10);
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.footer-strip-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+.footer-strip-links a, .footer-strip-social a {
+  font-family: var(--font-body); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: rgba(250,246,240,0.7); text-decoration: none;
+}
+.footer-strip-links a:hover, .footer-strip-social a:hover { color: var(--amber); }
+.footer-strip-contact {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 1.5rem;
+  font-family: var(--font-body); font-size: 0.8rem; color: rgba(250,246,240,0.55);
+}
+.footer-strip-social { display: flex; gap: 1.25rem; }

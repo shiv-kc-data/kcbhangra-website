@@ -1,10 +1,11 @@
 {
   "name": "kcbhangra-website",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Kansas City Bhangra static website (kcbhangra.com)",
   "scripts": {
+    "serve": "python3 -m http.server 4173",
     "test": "playwright test",
+    "test:prod": "BASE_URL=https://kcbhangra.com playwright test",
     "test:ui": "playwright test --ui"
   },
   "repository": {
@@ -13,13 +14,14 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/shiv-kc-data/kcbhangra-website/issues"
   },
-  "homepage": "https://github.com/shiv-kc-data/kcbhangra-website#readme",
+  "homepage": "https://kcbhangra.com",
   "devDependencies": {
     "@playwright/test": "^1.61.1"
-  }
+  },
+  "private": true
 }

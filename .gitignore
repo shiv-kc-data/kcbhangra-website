@@ -30,3 +30,6 @@ playwright-report/
 
 # OS
 .DS_Store
+
+# Keep the search-engine file even though *.txt is ignored
+!robots.txt

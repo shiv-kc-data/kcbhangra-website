@@ -3,12 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
-  <meta property="og:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC Current.jpg">
+  <meta property="og:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kcbhangra.com/">
+  <meta property="og:site_name" content="Kansas City Bhangra">
+  <link rel="canonical" href="https://kcbhangra.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kansas City Bhangra: Folk Dance Academy">
+  <meta name="twitter:description" content="Kansas City&#x27;s authentic folk Bhangra academy. Real Punjabi tradition. Ages 5 and up, all backgrounds. Classes in Olathe, KS.">
+  <meta name="twitter:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kansas City Bhangra: Folk Dance Academy</title>
   <meta name="description" content="Kansas City's authentic folk Bhangra academy. Real Punjabi tradition. Ages 5 and up, all backgrounds. Classes in Olathe, KS.">
   <meta property="og:title" content="Kansas City Bhangra: Folk Dance Academy">
-  <meta property="og:description" content="Real folk tradition from Punjab. Open to all ages and backgrounds. Classes in Olathe, KS.">
+  <meta property="og:description" content="Real folk tradition from Punjab. Ages 5 and up, all backgrounds. Classes in Olathe, KS.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -375,6 +383,8 @@
       letter-spacing: -0.03em;
     }
     .stat-number em { color: var(--amber); font-style: normal; }
+    .stat-number { white-space: nowrap; }
+    @media (prefers-reduced-motion: reduce) { #cursor-dot, #cursor-ring { display: none !important; } }
     .stat-label {
       font-family: var(--font-body);
       font-size: 0.75rem;
@@ -1000,6 +1010,33 @@
       #cursor-dot, #cursor-ring { display: none !important; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DanceSchool",
+  "name": "Kansas City Bhangra",
+  "alternateName": "KC Bhangra",
+  "url": "https://kcbhangra.com/",
+  "logo": "https://kcbhangra.com/assets/images/logo-transparent.png",
+  "image": "https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg",
+  "description": "Kansas City's folk Bhangra academy. Real Punjabi tradition. Ages 5 and up, all backgrounds. Classes in Olathe, KS.",
+  "telephone": "+1-646-421-9634",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1375 N Winchester St",
+    "addressLocality": "Olathe",
+    "addressRegion": "KS",
+    "postalCode": "66061",
+    "addressCountry": "US"
+  },
+  "areaServed": "Kansas City metro",
+  "sameAs": [
+    "https://instagram.com/kcbhangra",
+    "https://facebook.com/kcbhangra"
+  ]
+}
+  </script>
 </head>
 <body class="cursor-active">
 
@@ -1009,8 +1046,8 @@
 
   <!-- ANNOUNCEMENT BAR -->
   <div id="announcement-bar" style="background:var(--amber);padding:0.6rem 2.5rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;position:fixed;top:0;left:0;right:0;z-index:501;">
-    <p style="font-family:var(--font-body);font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);">Free intro class: Sep 6 · Fall 2026 enrollment open</p>
-    <a href="classes.html#enroll" style="font-family:var(--font-body);font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">Enroll now →</a>
+    <p style="font-family:var(--font-body);font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);">Spring 2027 session starts April · Waitlist open</p>
+    <a href="classes.html#enroll" style="font-family:var(--font-body);font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">Join waitlist →</a>
     <button onclick="document.getElementById('announcement-bar').style.display='none';document.getElementById('nav').style.top='0';" style="background:none;border:none;cursor:pointer;color:var(--black);opacity:0.4;font-size:1rem;padding:0;margin-left:0.5rem;line-height:1;" aria-label="Dismiss">✕</button>
   </div>
 
@@ -1085,7 +1122,7 @@
   <!-- ─── VENUE MARQUEE ──────────────────────────── -->
   <div class="venue-bar" role="complementary" aria-label="Past performance venues">
     <div class="marquee-track">
-      <div class="marquee-set" aria-hidden="true">
+      <div class="marquee-set">
         <span class="marquee-item">
           <span class="marquee-label">Performed at</span>
           <span class="marquee-dot"></span>
@@ -1096,6 +1133,12 @@
           University of Missouri, Kansas City
           <span class="marquee-dot"></span>
           Kansas State University
+          <span class="marquee-dot"></span>
+          Lied Center of Kansas
+          <span class="marquee-dot"></span>
+          Nelson-Atkins Museum of Art
+          <span class="marquee-dot"></span>
+          India Nite, Kansas City
           <span class="marquee-dot"></span>
         </span>
       </div>
@@ -1111,6 +1154,12 @@
           University of Missouri, Kansas City
           <span class="marquee-dot"></span>
           Kansas State University
+          <span class="marquee-dot"></span>
+          Lied Center of Kansas
+          <span class="marquee-dot"></span>
+          Nelson-Atkins Museum of Art
+          <span class="marquee-dot"></span>
+          India Nite, Kansas City
           <span class="marquee-dot"></span>
         </span>
       </div>
@@ -1189,7 +1238,7 @@
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;" class="apart-grid">
         <div class="apart-card js-reveal" style="background:var(--black);border-radius:3px;padding:2.25rem;position:relative;overflow:hidden;">
           <h3 style="font-family:var(--font-display);font-size:1.25rem;font-weight:800;color:var(--white);letter-spacing:-0.01em;margin-bottom:0.75rem;">Authentic folk tradition</h3>
-          <p style="font-family:var(--font-body);font-size:0.88rem;font-weight:300;color:var(--muted);line-height:1.7;">Not Bollywood. Not a studio adaptation. Our coaches learned from the OGs of Bhangra and teach the real foundations, the kind that apply to any Punjabi music.</p>
+          <p style="font-family:var(--font-body);font-size:0.88rem;font-weight:300;color:var(--muted);line-height:1.7;">Not Bollywood. Not a movie version. Our coaches learned from the OGs of Bhangra and teach the real foundations, the kind that apply to any Punjabi music.</p>
         </div>
         <div class="apart-card js-reveal" style="background:var(--black);border-radius:3px;padding:2.25rem;position:relative;overflow:hidden;">
           <h3 style="font-family:var(--font-display);font-size:1.25rem;font-weight:800;color:var(--white);letter-spacing:-0.01em;margin-bottom:0.75rem;">Beginner friendly, always</h3>
@@ -1216,15 +1265,15 @@
       </div>
 
       <div class="sessions-grid">
-        <!-- FALL SESSION -->
+        <!-- SPRING SESSION (waitlist open) -->
         <div class="session-card js-reveal">
-          <p class="session-label">Fall Session · 2026</p>
-          <h3 class="session-title">Fall<br>Enrollment</h3>
+          <p class="session-label">Spring Session · 2027</p>
+          <h3 class="session-title">Spring<br>Waitlist</h3>
 
           <div class="session-meta">
             <div class="session-meta-row">
               <span class="session-meta-key">When</span>
-              <span class="session-meta-val">Sundays · 8 classes</span>
+              <span class="session-meta-val">Starts April 2027 · Sundays · 8 classes</span>
             </div>
             <div class="session-meta-row">
               <span class="session-meta-key">Where</span>
@@ -1248,24 +1297,24 @@
             <div class="session-price-note">Per session · family discounts available</div>
           </div>
 
-          <a href="classes.html" class="btn btn-amber" style="width: 100%; justify-content: center;">Enroll Now →</a>
+          <a href="classes.html#enroll" class="btn btn-amber" style="width: 100%; justify-content: center;">Join the Spring Waitlist →</a>
 
           <div class="free-tag">First class is always free. No commitment.</div>
         </div>
 
-        <!-- SPRING SESSION -->
+        <!-- FALL SESSION (complete) -->
         <div class="session-card inactive js-reveal">
-          <p class="session-label">Spring Session · 2027</p>
-          <h3 class="session-title">Spring<br>Enrollment</h3>
+          <p class="session-label">Fall Session · 2026</p>
+          <h3 class="session-title">Fall<br>Wrapped</h3>
 
           <div class="session-meta">
             <div class="session-meta-row">
               <span class="session-meta-key">When</span>
-              <span class="session-meta-val">Sundays · 8 classes</span>
+              <span class="session-meta-val">Sep 6 to Nov 15, 2026</span>
             </div>
             <div class="session-meta-row">
-              <span class="session-meta-key">Where</span>
-              <span class="session-meta-val">Olathe, Kansas</span>
+              <span class="session-meta-key">Status</span>
+              <span class="session-meta-val">Complete. Thank you, families.</span>
             </div>
             <div class="session-meta-row">
               <span class="session-meta-key">Ages</span>
@@ -1273,19 +1322,7 @@
             </div>
           </div>
 
-          <div class="session-tiers">
-            <div class="tier-row"><span class="tier-pip"></span>Beginners</div>
-            <div class="tier-row"><span class="tier-pip"></span>Intermediate</div>
-            <div class="tier-row"><span class="tier-pip"></span>Advanced</div>
-            <div class="tier-row"><span class="tier-pip"></span>Adults</div>
-          </div>
-
-          <div class="session-price-block">
-            <div class="session-price">$200</div>
-            <div class="session-price-note">Per session · family discounts available</div>
-          </div>
-
-          <a href="classes.html" class="btn btn-outline-white" style="width: 100%; justify-content: center; border-color: rgba(250,246,240,0.15);">Join Waitlist →</a>
+          <a href="classes.html" class="btn btn-outline-white" style="width: 100%; justify-content: center; border-color: rgba(250,246,240,0.15);">See Spring details →</a>
         </div>
       </div>
     </div>
@@ -1354,7 +1391,7 @@
   <section class="instructor-section">
     <div class="instructor-inner">
       <div class="instructor-photo js-fade">
-        <img src="assets/images/Website_Perf/UMKC Chakra.png" alt="Coach Shiv with KC Bhangra students" loading="lazy">
+        <img src="assets/images/Website_Perf/umkc-chakra.jpg" alt="Coach Shiv with KC Bhangra students" loading="lazy">
         <div class="instructor-badge">
           <div class="instructor-badge-num">20<em style="font-style:normal; color:rgba(15,14,12,0.6)">+</em></div>
           <div class="instructor-badge-label">Years dancing</div>
@@ -1541,7 +1578,8 @@
     const cursorDot  = document.getElementById('cursor-dot');
     const cursorRing = document.getElementById('cursor-ring');
 
-    if (!isTouchDevice) {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!isTouchDevice && !reduceMotion) {
       let mx = -100, my = -100;
       let rx = -100, ry = -100;
 

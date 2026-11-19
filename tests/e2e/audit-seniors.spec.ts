@@ -114,7 +114,7 @@ test.describe('KC Bhangra audit', () => {
     await page.goto(fileUrl('seniors.html'));
     const bad = await page.evaluate(() => {
       const out: string[] = [];
-      document.querySelectorAll('.signup-form input, .signup-form textarea, .signup-form select').forEach((el) => {
+      document.querySelectorAll('.signup-form input:not([type=hidden]), .signup-form textarea, .signup-form select').forEach((el) => {
         const cs = getComputedStyle(el as HTMLElement);
         const fs = parseFloat(cs.fontSize);
         if (fs < 16) out.push(`${(el as HTMLInputElement).name}: ${fs}px`);

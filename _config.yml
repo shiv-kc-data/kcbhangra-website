@@ -1,0 +1,26 @@
+# GitHub Pages build config. Keeps internal docs, tooling and design sources off the live site.
+exclude:
+  - CLAUDE.md
+  - WEBSITE-SPEC.md
+  - playwright-SKILL.md
+  - playwright.config.ts
+  - package.json
+  - package-lock.json
+  - node_modules
+  - tests
+  - test-results
+  - automation
+  - instagram
+  - MerchInspo
+  - schedule-fall-2026.html
+  - schedule-fall-2026-dp.html
+  - schedule-fall-2026.jpg
+  - schedule-fall-2026.original.jpg
+  - schedule-fall-2026-whatsapp-dp.jpg
+  - "*.md"
+  - "*.txt"
+  - "*.psd"
+  - "*.bak"
+  - "assets/videos/WhatsApp Video 2026-08-18 at 10.28.42 PM copy.mp4"
+include:
+  - robots.txt
