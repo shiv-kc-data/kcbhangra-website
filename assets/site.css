@@ -160,7 +160,7 @@ img { display: block; max-width: 100%; }
     }
 
 .form-group input::placeholder,
-    .form-group textarea::placeholder { color: rgba(250,246,240,0.2); }
+    .form-group textarea::placeholder { color: rgba(250,246,240,0.5); }
 
 .form-group input:focus,
     .form-group select:focus,
@@ -209,7 +209,7 @@ img { display: block; max-width: 100%; }
 }
 
 /* ─── FORM SUCCESS + ERROR (assets/forms.js) ─── */
-.form-hint { font-family: var(--font-body); font-size: 0.72rem; font-weight: 300; color: rgba(250,246,240,0.45); margin: -0.25rem 0 1rem; }
+.form-hint { font-family: var(--font-body); font-size: 0.72rem; font-weight: 300; color: rgba(250,246,240,0.65); margin: -0.25rem 0 1rem; }
 .form-error {
   font-family: var(--font-body); font-size: 0.82rem; line-height: 1.6; color: var(--cream);
   background: rgba(220,70,50,0.15); border: 1px solid rgba(220,70,50,0.45);
@@ -236,3 +236,10 @@ img { display: block; max-width: 100%; }
   font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em;
   color: var(--amber); text-decoration: underline; text-underline-offset: 3px;
 }
+
+/* Optional / either-or markers on form labels */
+.opt { opacity: 0.75; text-transform: none; letter-spacing: 0; font-weight: 400; }
+
+/* If the animation library fails to load, show everything that starts hidden */
+html.no-anim .js-reveal, html.no-anim .js-fade, html.no-anim .hero-eyebrow, html.no-anim .hero-sub,
+html.no-anim .hero-ctas, html.no-anim .hero-note, html.no-anim .hero-headline .line-inner { opacity: 1 !important; transform: none !important; }

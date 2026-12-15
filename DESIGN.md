@@ -43,6 +43,13 @@ and pause background video when it is set).
 - Text over video sits on a dark gradient. If you change the hero video, check the subhead on a phone.
 - The announcement bar must stay on one line at 360px wide. Use the `bar-short` copy for phones.
 - Test every change at 360px and at desktop width before it ships.
+- Readable text meets WCAG AA: 4.5:1, or 3:1 for text 24px and up. Grey text on dark uses `--muted` (cream at 0.65),
+  never lower. Grey text on cream uses `rgba(15,14,12,0.7)`. Amber text on cream uses `#a35f00`.
+- White text on brand buttons: WhatsApp green takes dark text; Instagram is `#C13584`, Messenger `#165FC7`.
+- Anything that starts hidden for an animation must show if GSAP fails to load. Each page has a stub after the
+  GSAP script tags that adds `html.no-anim`, and `site.css` forces those elements visible.
+- Forms mark every optional field with `<span class="opt">(optional)</span>`. Email and phone say "(or phone)" and
+  "(or email)" because one of the two is required.
 
 ## Copy
 
