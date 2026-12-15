@@ -1,9 +1,9 @@
 /* Google Analytics 4 for kcbhangra.com.
-   Tracking is OFF until a measurement ID is pasted below.
+   Tracking is ON (measurement ID set Dec 15, 2026).
    Find it in Google Analytics: Admin > Data streams > kcbhangra.com > Measurement ID.
    It looks like G-XXXXXXXXXX. */
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-Y9W7HDH3GZ';
 
   window.kcbTrack = function () {}; // no-op until GA loads
   if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
