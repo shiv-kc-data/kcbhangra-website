@@ -10,14 +10,17 @@ const PAGES = [
 ];
 
 test.describe('KC Bhangra audit', () => {
-  test('every page links to seniors.html in nav + drawer', async ({ page }) => {
+  // Dec 2026: Seniors moved out of the main nav and drawer into the footer.
+  test('every page links to seniors.html from the footer, not the nav', async ({ page }) => {
     const problems: string[] = [];
     for (const p of PAGES) {
       await page.goto(fileUrl(p));
       const navLink = await page.locator('.nav-links a[href="seniors.html"]').count();
       const drawerLink = await page.locator('.nav-drawer a[href="seniors.html"]').count();
-      if (navLink !== 1) problems.push(`${p}: nav-links seniors count=${navLink}`);
-      if (drawerLink !== 1) problems.push(`${p}: nav-drawer seniors count=${drawerLink}`);
+      const footerLink = await page.locator('footer a[href="seniors.html"]').count();
+      if (navLink !== 0) problems.push(`${p}: nav-links seniors count=${navLink}`);
+      if (drawerLink !== 0) problems.push(`${p}: nav-drawer seniors count=${drawerLink}`);
+      if (footerLink < 1) problems.push(`${p}: footer seniors count=${footerLink}`);
     }
     expect(problems, problems.join('\n')).toEqual([]);
   });
