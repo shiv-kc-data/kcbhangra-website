@@ -1,5 +1,5 @@
 /**
- * KC Bhangra — Formspree auto-reply
+ * KC Bhangra: Formspree auto-reply
  *
  * Formspree's own autoresponse is a paid feature. This does the same job for
  * free from the kcbhangra@gmail.com account.
