@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <meta property="og:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg">
   <meta property="og:title" content="Bhangra Fitness For Seniors: Kansas City Bhangra">
   <meta property="og:description" content="Free 8-week bhangra fitness program for seniors 50+, in partnership with Rangla KC Seniors. Move, laugh, and dance together in Olathe, KS.">
@@ -211,12 +212,13 @@
       .btn-calendar { width: 100%; justify-content: center; text-align: center; }
     }
   </style>
+  <script src="assets/analytics.js"></script>
 </head>
 <body>
 
   <!-- ANNOUNCEMENT BAR -->
   <div id="announcement-bar">
-    <p>Seniors round one wrapped · Next round coming</p>
+    <p><span class="bar-long">Seniors round one wrapped · Next round coming</span><span class="bar-short">Next seniors round coming</span></p>
     <a href="#signup">Get notified →</a>
     <button onclick="document.getElementById('announcement-bar').style.display='none'" aria-label="Dismiss">✕</button>
   </div>
@@ -230,7 +232,6 @@
       <li><a href="workshops.html">Workshops</a></li>
       <li><a href="performances.html">Performances</a></li>
       <li><a href="merch.html">Merch</a></li>
-      <li><a href="seniors.html" class="active">Seniors</a></li>
       <li><a href="#signup" class="nav-cta">Get Notified</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
@@ -246,14 +247,13 @@
     <a href="workshops.html" onclick="closeDrawer()">Workshops</a>
     <a href="performances.html" onclick="closeDrawer()">Performances</a>
     <a href="merch.html" onclick="closeDrawer()">Merch</a>
-    <a href="seniors.html" style="color:var(--amber);" onclick="closeDrawer()">Seniors</a>
     <a href="#signup" onclick="closeDrawer()">Get Notified</a>
   </div>
 
   <!-- PAGE HEADER -->
   <header class="page-header">
     <div class="header-video" aria-hidden="true">
-      <video autoplay muted loop playsinline preload="none">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/images/posters/seniors-bg.jpg">
         <source src="assets/videos/seniors-bg.mp4" type="video/mp4">
       </video>
     </div>
@@ -423,6 +423,7 @@
           <a href="https://wa.me/16464219634" target="_blank" rel="noopener">WhatsApp</a>
           <a href="https://instagram.com/kcbhangra" target="_blank" rel="noopener">Instagram</a>
           <a href="https://facebook.com/kcbhangra" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:kcbhangra@gmail.com" class="footer-email">kcbhangra@gmail.com</a>
         </span>
       </div>
     </div>
@@ -437,6 +438,11 @@
 
   <script>
     gsap.registerPlugin(ScrollTrigger);
+    /* Respect reduced motion: every reveal finishes instantly instead of sliding in */
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      gsap.globalTimeline.timeScale(1000);
+      document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+    }
 
     gsap.utils.toArray('.js-reveal').forEach(el => {
       gsap.fromTo(el, { opacity: 0, y: 44 }, {

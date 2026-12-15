@@ -19,7 +19,7 @@ test('contact form requires email before submission', async ({ page }) => {
 test('classes enroll form requires name before submission', async ({ page }) => {
   await page.goto('/classes.html');
   await page.locator('#enroll').scrollIntoViewIfNeeded();
-  await page.getByRole('button', { name: /claim.*spot|enroll|submit/i }).click();
+  await page.getByRole('button', { name: /join the waitlist|enroll|submit/i }).click();
   await expect(page).toHaveURL(/classes\.html/);
 });
 

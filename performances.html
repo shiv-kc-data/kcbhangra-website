@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <meta property="og:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg">
   <meta property="og:title" content="Performances: Kansas City Bhangra">
   <meta property="og:description" content="Kansas City Bhangra performing at the Kauffman Center, KC Current, UMKC, Kansas State University, and more.">
@@ -187,13 +188,30 @@
       .page-header, .venues-section, .video-section, .gallery-section, .cta-strip, footer { padding-left: 1.25rem; padding-right: 1.25rem; }
       .gallery-grid { grid-template-columns: 1fr; }
     }
+    /* ─── PERFORMANCE BOOKING ─── */
+    .booking-section { background: var(--black-warm); padding: 7rem 2.5rem; border-top: 1px solid var(--border); scroll-margin-top: var(--chrome-h, 110px); }
+    .booking-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.1fr; gap: 6rem; align-items: start; }
+    .booking-left h2 { font-family: var(--font-display); font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 800; letter-spacing: -0.02em; color: var(--white); line-height: 1.02; margin-bottom: 1.25rem; }
+    .booking-left h2 span { color: var(--amber); }
+    .booking-left p { font-family: var(--font-body); font-size: 0.95rem; font-weight: 300; color: rgba(250,246,240,0.7); line-height: 1.72; margin-bottom: 1rem; max-width: 42ch; }
+    .booking-form { background: var(--black); border: 1px solid var(--border); border-radius: 3px; padding: 2.5rem; }
+    .booking-form textarea { resize: vertical; min-height: 100px; }
+    .booking-form .form-ctas { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1.5rem; }
+    .booking-form .form-ctas .btn { width: 100%; justify-content: center; }
+    @media (max-width: 960px) { .booking-inner { grid-template-columns: 1fr; gap: 2.5rem; } }
+    @media (max-width: 600px) {
+      .booking-section { padding: 4.5rem 1.25rem; }
+      .booking-form { padding: 1.75rem 1.25rem; }
+      .booking-form .form-row { grid-template-columns: 1fr; }
+    }
   </style>
+  <script src="assets/analytics.js"></script>
 </head>
 <body>
 
   <!-- ANNOUNCEMENT BAR -->
   <div id="announcement-bar">
-    <p>Spring 2027 session starts April · Waitlist open</p>
+    <p><span class="bar-long">Spring 2027 session starts April · Waitlist open</span><span class="bar-short">Spring 2027 waitlist open</span></p>
     <a href="classes.html#enroll">Join waitlist →</a>
     <button onclick="document.getElementById('announcement-bar').style.display='none'" aria-label="Dismiss">✕</button>
   </div>
@@ -207,8 +225,7 @@
       <li><a href="workshops.html">Workshops</a></li>
       <li><a href="performances.html" class="active">Performances</a></li>
       <li><a href="merch.html">Merch</a></li>
-      <li><a href="seniors.html">Seniors</a></li>
-      <li><a href="classes.html#enroll" class="nav-cta">Enroll Free</a></li>
+      <li><a href="classes.html#enroll" class="nav-cta">Join Waitlist</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -223,8 +240,7 @@
     <a href="workshops.html" onclick="closeDrawer()">Workshops</a>
     <a href="performances.html" onclick="closeDrawer()">Performances</a>
     <a href="merch.html" onclick="closeDrawer()">Merch</a>
-    <a href="seniors.html" onclick="closeDrawer()">Seniors</a>
-    <a href="classes.html#enroll" style="color:var(--amber);" onclick="closeDrawer()">Enroll Free</a>
+    <a href="classes.html#enroll" style="color:var(--amber);" onclick="closeDrawer()">Join Waitlist →</a>
   </div>
 
   <!-- PAGE HEADER -->
@@ -299,7 +315,7 @@
         <div class="video-item js-reveal">
           <div class="video-embed">
             <a class="video-thumb-link" href="https://youtu.be/Mkk9F88_4AQ" target="_blank" rel="noopener" aria-label="Watch Farishtey at India Nite 2025 on YouTube (opens in new tab)">
-              <img src="https://img.youtube.com/vi/Mkk9F88_4AQ/hqdefault.jpg" alt="Video thumbnail: Farishtey at India Nite 2025" loading="lazy">
+              <img width="480" height="360" src="https://img.youtube.com/vi/Mkk9F88_4AQ/hqdefault.jpg" alt="Video thumbnail: Farishtey at India Nite 2025" loading="lazy">
               <div class="video-thumb-play">
                 <div class="video-thumb-play-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="#0f0e0c"><path d="M8 5v14l11-7z"/></svg>
@@ -313,7 +329,7 @@
         <div class="video-item js-reveal">
           <div class="video-embed">
             <a class="video-thumb-link" href="https://youtu.be/GPDDzkWsChA" target="_blank" rel="noopener" aria-label="Watch Rooh Punjab Di on YouTube (opens in new tab)">
-              <img src="https://img.youtube.com/vi/GPDDzkWsChA/hqdefault.jpg" alt="Video thumbnail: Rooh Punjab Di" loading="lazy">
+              <img width="480" height="360" src="https://img.youtube.com/vi/GPDDzkWsChA/hqdefault.jpg" alt="Video thumbnail: Rooh Punjab Di" loading="lazy">
               <div class="video-thumb-play">
                 <div class="video-thumb-play-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="#0f0e0c"><path d="M8 5v14l11-7z"/></svg>
@@ -327,7 +343,7 @@
         <div class="video-item js-reveal">
           <div class="video-embed">
             <a class="video-thumb-link" href="https://youtu.be/KhivgjMUsjM" target="_blank" rel="noopener" aria-label="Watch KC Bhangra advanced team on YouTube (opens in new tab)">
-              <img src="https://img.youtube.com/vi/KhivgjMUsjM/hqdefault.jpg" alt="Video thumbnail: KC Bhangra advanced team" loading="lazy">
+              <img width="480" height="360" src="https://img.youtube.com/vi/KhivgjMUsjM/hqdefault.jpg" alt="Video thumbnail: KC Bhangra advanced team" loading="lazy">
               <div class="video-thumb-play">
                 <div class="video-thumb-play-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="#0f0e0c"><path d="M8 5v14l11-7z"/></svg>
@@ -341,7 +357,7 @@
         <div class="video-item js-reveal">
           <div class="video-embed">
             <a class="video-thumb-link" href="https://youtu.be/Xv4t9EZl6Yk" target="_blank" rel="noopener" aria-label="Watch KC Bhangra all girls team on YouTube (opens in new tab)">
-              <img src="https://img.youtube.com/vi/Xv4t9EZl6Yk/hqdefault.jpg" alt="Video thumbnail: KC Bhangra all girls team" loading="lazy">
+              <img width="480" height="360" src="https://img.youtube.com/vi/Xv4t9EZl6Yk/hqdefault.jpg" alt="Video thumbnail: KC Bhangra all girls team" loading="lazy">
               <div class="video-thumb-play">
                 <div class="video-thumb-play-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="#0f0e0c"><path d="M8 5v14l11-7z"/></svg>
@@ -365,28 +381,28 @@
       <!-- Each .gallery-item: add <img src="assets/images/performances/photo.jpg" alt="description"> -->
       <div class="gallery-grid">
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/KC Current.jpg" alt="KC Bhangra performing at KC Current stadium" loading="lazy">
+          <img width="1332" height="888" src="assets/images/Website_Perf/KC Current.jpg" alt="KC Bhangra performing at KC Current stadium" loading="lazy">
         </div>
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/IAKC2.jpg" alt="KC Bhangra student performing on stage" loading="lazy">
+          <img width="1281" height="1600" src="assets/images/Website_Perf/IAKC2.jpg" alt="KC Bhangra student performing on stage" loading="lazy">
         </div>
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/Kauffman4.jpg" alt="KC Bhangra at Kauffman Center" loading="lazy">
+          <img width="1067" height="1600" src="assets/images/Website_Perf/Kauffman4.jpg" alt="KC Bhangra at Kauffman Center" loading="lazy">
         </div>
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/Lied Center.jpg" alt="KC Bhangra full group on stage at Lied Center" loading="lazy">
+          <img width="1600" height="1067" src="assets/images/Website_Perf/Lied Center.jpg" alt="KC Bhangra full group on stage at Lied Center" loading="lazy">
         </div>
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/IAKC.jpg" alt="KC Bhangra students performing in traditional costume" loading="lazy">
+          <img width="1280" height="1600" src="assets/images/Website_Perf/IAKC.jpg" alt="KC Bhangra students performing in traditional costume" loading="lazy">
         </div>
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/performance.jpg" alt="KC Bhangra stage performance" loading="lazy">
+          <img width="1337" height="1365" src="assets/images/Website_Perf/performance.jpg" alt="KC Bhangra stage performance" loading="lazy">
         </div>
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/perf6.jpg" alt="KC Bhangra performers at the Liberty Memorial" loading="lazy">
+          <img width="1044" height="1215" src="assets/images/Website_Perf/perf6.jpg" alt="KC Bhangra performers at the Liberty Memorial" loading="lazy">
         </div>
         <div class="gallery-item js-fade">
-          <img src="assets/images/Website_Perf/IAKC5.jpg" alt="KC Bhangra dancer in yellow at outdoor stage" loading="lazy">
+          <img width="1066" height="1600" src="assets/images/Website_Perf/IAKC5.jpg" alt="KC Bhangra dancer in yellow at outdoor stage" loading="lazy">
         </div>
       </div>
     </div>
@@ -397,11 +413,116 @@
     <div class="cta-strip-inner">
       <h2>Want KC Bhangra<br>at your event?</h2>
       <div class="cta-strip-btns">
-        <a href="workshops.html" class="btn btn-outline-dark">Book a Workshop →</a>
+        <a href="#book" class="btn btn-outline-dark">Book a Performance ↓</a>
         <a href="classes.html#enroll" class="btn" style="background:var(--black);color:var(--white);">Join a Class</a>
       </div>
     </div>
   </div>
+
+
+  <!-- PERFORMANCE BOOKING -->
+  <section class="booking-section" id="book">
+    <div class="booking-inner">
+      <div class="booking-left js-reveal">
+        <p class="section-tag">Book a performance</p>
+        <h2>Bring Bhangra<br>to your <span>event.</span></h2>
+        <p>Festivals, halftime shows, corporate nights, campus events and private parties. Tell us the date and the room, and we'll tell you what we can bring.</p>
+        <p>We reply within 48 hours. Pricing depends on the date, set length and travel, so we talk it through once we know the details.</p>
+      </div>
+
+      <form class="booking-form js-reveal" action="https://formspree.io/f/xjgqzkpk" method="POST" data-ajax data-lead="performance_booking" data-contact-either="book-email,book-phone">
+        <input type="hidden" name="subject" value="KCB LEAD: Performance booking">
+        <div class="form-title">Request a performance</div>
+        <div class="form-subtitle">No commitment. Just the details.</div>
+
+        <div class="form-group">
+          <label for="book-name">Your name</label>
+          <input type="text" id="book-name" name="name" placeholder="Full name" autocomplete="name" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="book-email">Email address</label>
+            <input type="email" id="book-email" name="email" placeholder="you@example.com" autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="book-phone">Phone number</label>
+            <input type="tel" id="book-phone" name="phone" placeholder="Phone number" autocomplete="tel" pattern="^(\+1[-.\s]?)?\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}$" title="Enter a 10-digit US phone number, e.g. (913) 555-0000">
+          </div>
+        </div>
+        <p class="form-hint">Email or phone is fine.</p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="book-type">Type of event</label>
+            <select id="book-type" name="event_type" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="festival-cultural">Festival or cultural event</option>
+              <option value="corporate">Corporate event</option>
+              <option value="sports">Sports or halftime show</option>
+              <option value="school-university">School or university</option>
+              <option value="private-party">Private party</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="book-date">Event date</label>
+            <input type="date" id="book-date" name="event_date">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="book-venue">Venue and city</label>
+            <input type="text" id="book-venue" name="venue_city" placeholder="e.g. Union Station, Kansas City">
+          </div>
+          <div class="form-group">
+            <label for="book-size">Audience size</label>
+            <select id="book-size" name="audience_size">
+              <option value="" disabled selected>Select one</option>
+              <option value="under-100">Under 100</option>
+              <option value="100-500">100 to 500</option>
+              <option value="500-2000">500 to 2,000</option>
+              <option value="2000-plus">2,000 or more</option>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="book-length">Set length</label>
+            <select id="book-length" name="set_length">
+              <option value="" disabled selected>Select one</option>
+              <option value="under-10">Under 10 minutes</option>
+              <option value="10-20">10 to 20 minutes</option>
+              <option value="20-plus">20 minutes or more</option>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="book-budget">Budget <span style="opacity:0.6;text-transform:none;letter-spacing:0;">(optional)</span></label>
+            <input type="text" id="book-budget" name="budget" placeholder="If you have one in mind">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="book-message">Anything else?</label>
+          <textarea id="book-message" name="message" placeholder="Stage size, timing in the program, audience participation..."></textarea>
+        </div>
+
+        <div class="form-ctas">
+          <button type="submit" class="btn btn-amber">Send Booking Request →</button>
+        </div>
+        <p class="form-error" role="alert" hidden>That didn't go through. Please try again, or message us on <a href="https://wa.me/16464219634" target="_blank" rel="noopener">WhatsApp</a>.</p>
+        <div class="form-success" hidden>
+          <svg viewBox="0 0 52 52" aria-hidden="true"><circle class="check-ring" cx="26" cy="26" r="24"/><path class="check-mark" d="M15 27l7 7 15-15"/></svg>
+          <h3>Request received.</h3>
+          <p>We'll get back to you within 48 hours to talk through the date and the details.</p>
+        </div>
+      </form>
+    </div>
+  </section>
 
   <!-- FLOATING CONTACT -->
   <div id="fab-wrap" style="position:fixed;bottom:1.75rem;right:1.75rem;z-index:800;display:flex;flex-direction:column;align-items:flex-end;gap:0.6rem;">
@@ -443,6 +564,7 @@
           <a href="https://wa.me/16464219634" target="_blank" rel="noopener">WhatsApp</a>
           <a href="https://instagram.com/kcbhangra" target="_blank" rel="noopener">Instagram</a>
           <a href="https://facebook.com/kcbhangra" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:kcbhangra@gmail.com" class="footer-email">kcbhangra@gmail.com</a>
         </span>
       </div>
     </div>
@@ -457,6 +579,8 @@
 
   <script>
     gsap.registerPlugin(ScrollTrigger);
+    /* Respect reduced motion: every reveal finishes instantly instead of sliding in */
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.globalTimeline.timeScale(1000);
 
     gsap.utils.toArray('.js-reveal').forEach(el => {
       gsap.fromTo(el, { opacity: 0, y: 44 }, {
@@ -522,5 +646,6 @@
     })();
   </script>
 
+  <script src="assets/forms.js" defer></script>
 </body>
 </html>

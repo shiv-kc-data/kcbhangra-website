@@ -40,20 +40,16 @@ for (const { path, label } of allPages) {
   });
 }
 
-test('home page primary CTA links to classes page', async ({ page, isMobile }) => {
+test('home page primary CTA links to the waitlist form', async ({ page, isMobile }) => {
   await page.goto('/');
-  if (isMobile) {
-    // Mobile: hero CTA is "Book Your Free Class →"
-    const cta = page.getByRole('link', { name: /Book Your Free Class/i }).first();
-    await expect(cta).toBeVisible();
-    const href = await cta.getAttribute('href');
-    expect(href).toContain('classes.html');
-  } else {
-    // Desktop: nav has "Enroll Free" linking to classes.html#enroll
-    const enrollLink = page.locator('#nav').getByRole('link', { name: /enroll free/i });
-    await expect(enrollLink).toBeVisible();
-    const href = await enrollLink.getAttribute('href');
-    expect(href).toContain('classes.html#enroll');
+  // Hero CTA is the Spring 2027 waitlist on every device
+  const cta = page.locator('.hero-ctas').getByRole('link', { name: /Join the Spring 2027 Waitlist/i });
+  await expect(cta).toBeVisible();
+  await expect(cta).toHaveAttribute('href', 'classes.html#enroll');
+  if (!isMobile) {
+    const navCta = page.locator('#nav').getByRole('link', { name: /join waitlist/i });
+    await expect(navCta).toBeVisible();
+    await expect(navCta).toHaveAttribute('href', 'classes.html#enroll');
   }
 });
 

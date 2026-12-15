@@ -14,7 +14,7 @@ script.google.com signed in as kcbhangra@gmail.com, run `setup` once, then run
 `dryRun` to preview before it sends anything real.
 
 The reply copy lives in the `TEMPLATES` object at the top of the file. Each of
-the four lead forms gets its own wording, matched on the hidden `subject` field
+the five lead forms gets its own wording, matched on the hidden `subject` field
 that each form now submits:
 
 | Form | Hidden `subject` value |
@@ -23,6 +23,7 @@ that each form now submits:
 | seniors.html | `KCB LEAD: Seniors program` |
 | workshops.html | `KCB LEAD: Workshop / booking request` |
 | services.html | `KCB LEAD: Services inquiry` |
+| performances.html | `KCB LEAD: Performance booking` (posts to the services Formspree form) |
 
 `contact.html` keeps its own user-selected subject dropdown and falls through to
 the DEFAULT template.

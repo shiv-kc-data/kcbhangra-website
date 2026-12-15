@@ -1,3 +1,4 @@
+img { height: auto; }
 /* site.css — shared styles for kcbhangra.com
    Rules here were identical across 5+ pages. Page-specific rules and all
    @media blocks remain inline in each HTML file and override this sheet. */
@@ -188,3 +189,50 @@ img { display: block; max-width: 100%; }
   font-family: var(--font-body); font-size: 0.8rem; color: rgba(250,246,240,0.55);
 }
 .footer-strip-social { display: flex; gap: 1.25rem; }
+
+/* ─── ANNOUNCEMENT BAR: short copy on phones ─── */
+#announcement-bar .bar-short { display: none; }
+@media (max-width: 600px) {
+  #announcement-bar { padding: 0.55rem 1rem; gap: 0.85rem; }
+  #announcement-bar p, #announcement-bar a { font-size: 0.68rem; letter-spacing: 0.08em; }
+  #announcement-bar .bar-long { display: none; }
+  #announcement-bar .bar-short { display: inline; white-space: nowrap; }
+}
+
+/* Footer email reads as an address, not a shouted label */
+.footer-strip-social a.footer-email,
+.footer-col a.footer-email { text-transform: none; letter-spacing: 0.02em; }
+.footer-strip-social { flex-wrap: wrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none !important; }
+}
+
+/* ─── FORM SUCCESS + ERROR (assets/forms.js) ─── */
+.form-hint { font-family: var(--font-body); font-size: 0.72rem; font-weight: 300; color: rgba(250,246,240,0.45); margin: -0.25rem 0 1rem; }
+.form-error {
+  font-family: var(--font-body); font-size: 0.82rem; line-height: 1.6; color: var(--cream);
+  background: rgba(220,70,50,0.15); border: 1px solid rgba(220,70,50,0.45);
+  border-radius: 2px; padding: 0.8rem 1rem; margin-top: 1rem;
+}
+.form-error a { color: var(--amber); }
+.form-success { text-align: center; padding: 2rem 0.5rem; outline: none; }
+.form-success h3 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; color: var(--white); margin: 1rem 0 0.5rem; }
+.form-success p { font-family: var(--font-body); font-size: 0.9rem; font-weight: 300; color: rgba(250,246,240,0.7); line-height: 1.65; max-width: 34ch; margin: 0 auto; }
+.form-success svg { width: 64px; height: 64px; }
+.form-success .check-ring { stroke: var(--amber); stroke-width: 2.5; fill: none; opacity: 0.35; }
+.form-success .check-mark {
+  stroke: var(--amber); stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 40; stroke-dashoffset: 40;
+}
+.form-success.is-visible .check-mark { animation: kcb-check 0.6s 0.15s ease-out forwards; }
+@keyframes kcb-check { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .form-success .check-mark { stroke-dashoffset: 0; animation: none !important; }
+}
+.enroll-form [hidden], form[data-ajax] [hidden] { display: none !important; }
+.form-again {
+  margin-top: 1.25rem; background: none; border: none; cursor: pointer; padding: 0.25rem;
+  font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em;
+  color: var(--amber); text-decoration: underline; text-underline-offset: 3px;
+}

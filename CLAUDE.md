@@ -26,9 +26,11 @@ Apply all visual, written output:
 
 ## Project Assets
 
-- `index.html` — current website build
-- `assets/site.css` — shared styles (nav, footer, buttons, forms, base). Edit here for anything appearing on multiple pages; page-specific rules stay in each file's inline `<style>`
-- `content_instructions.md` — copy guardrails (load when writing any text)
-- `kcbhangra_complete.pdf` — reference document for brand/content
-- YouTube transcripts (`YoutubeVideoTranscript*.txt`) — source material for content
-- Screenshot references (`screencapture-*.png`) — design reference sites
+- `DESIGN.md`: the working design and copy rules (one call to action, motion limits, pricing wording, forms). Read it before any visible change.
+- `WEBSITE-SPEC.md`: the owner's spec for content, pricing and contact details
+- `README.md`: layout, local preview, tests and the season update checklist
+- `index.html` and the other root `*.html` files: the public pages
+- `assets/site.css`: shared styles (nav, footer, buttons, forms, base). Edit here for anything appearing on multiple pages; page-specific rules stay in each file's inline `<style>`
+- `assets/forms.js`: background form sending, the success state and the lead event
+- `assets/analytics.js`: Google Analytics 4 loader (off until a measurement ID is added)
+- `automation/`: the Formspree auto-reply script (runs in Google Apps Script, not on the site)

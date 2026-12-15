@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <meta property="og:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kcbhangra.com/">
@@ -177,6 +178,25 @@
       object-position: center;
       opacity: 0.45;
     }
+    /* Darken the side and bottom where the copy sits so text stays readable over any frame */
+    .hero-video::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to top, rgba(15,14,12,0.85) 0%, rgba(15,14,12,0.35) 45%, rgba(15,14,12,0) 75%),
+        linear-gradient(to right, rgba(15,14,12,0.55) 0%, rgba(15,14,12,0) 60%);
+      pointer-events: none;
+    }
+    .hero-note {
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--amber);
+      margin-top: 0.9rem;
+      opacity: 0;
+    }
 
     /* Watermark logo in hero background */
     .hero-watermark {
@@ -252,8 +272,9 @@
     .hero-sub {
       font-family: var(--font-body);
       font-size: 1.05rem;
-      font-weight: 300;
-      color: var(--muted);
+      font-weight: 400;
+      color: rgba(250,246,240,0.86);
+      text-shadow: 0 1px 12px rgba(15,14,12,0.6);
       max-width: 38ch;
       line-height: 1.65;
       margin-bottom: 2.5rem;
@@ -383,7 +404,7 @@
       letter-spacing: -0.03em;
     }
     .stat-number em { color: var(--amber); font-style: normal; }
-    .stat-number { white-space: nowrap; }
+    .stat-number { white-space: nowrap; font-variant-numeric: tabular-nums; }
     @media (prefers-reduced-motion: reduce) { #cursor-dot, #cursor-ring { display: none !important; } }
     .stat-label {
       font-family: var(--font-body);
@@ -1037,6 +1058,7 @@
   ]
 }
   </script>
+  <script src="assets/analytics.js"></script>
 </head>
 <body class="cursor-active">
 
@@ -1045,10 +1067,10 @@
   <div id="cursor-ring" aria-hidden="true"></div>
 
   <!-- ANNOUNCEMENT BAR -->
-  <div id="announcement-bar" style="background:var(--amber);padding:0.6rem 2.5rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;position:fixed;top:0;left:0;right:0;z-index:501;">
-    <p style="font-family:var(--font-body);font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);">Spring 2027 session starts April · Waitlist open</p>
-    <a href="classes.html#enroll" style="font-family:var(--font-body);font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">Join waitlist →</a>
-    <button onclick="document.getElementById('announcement-bar').style.display='none';document.getElementById('nav').style.top='0';" style="background:none;border:none;cursor:pointer;color:var(--black);opacity:0.4;font-size:1rem;padding:0;margin-left:0.5rem;line-height:1;" aria-label="Dismiss">✕</button>
+  <div id="announcement-bar">
+    <p><span class="bar-long">Spring 2027 session starts April · Waitlist open</span><span class="bar-short">Spring 2027 waitlist open</span></p>
+    <a href="classes.html#enroll">Join waitlist →</a>
+    <button onclick="document.getElementById('announcement-bar').style.display='none';document.getElementById('nav').style.top='0';" aria-label="Dismiss">✕</button>
   </div>
 
   <!-- ─── NAV ──────────────────────────────────── -->
@@ -1061,8 +1083,7 @@
       <li><a href="workshops.html">Workshops</a></li>
       <li><a href="performances.html">Performances</a></li>
       <li><a href="merch.html">Merch</a></li>
-      <li><a href="seniors.html">Seniors</a></li>
-      <li><a href="classes.html#enroll" class="nav-cta">Enroll Free</a></li>
+      <li><a href="classes.html#enroll" class="nav-cta">Join Waitlist</a></li>
     </ul>
 
     <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
@@ -1078,15 +1099,14 @@
     <a href="workshops.html" onclick="closeDrawer()">Workshops</a>
     <a href="performances.html" onclick="closeDrawer()">Performances</a>
     <a href="merch.html" onclick="closeDrawer()">Merch</a>
-    <a href="seniors.html" onclick="closeDrawer()">Seniors</a>
-    <a href="classes.html#enroll" style="color: var(--amber);" onclick="closeDrawer()">Enroll Free →</a>
+    <a href="classes.html#enroll" style="color: var(--amber);" onclick="closeDrawer()">Join Waitlist →</a>
   </div>
 
 
   <!-- ─── HERO ───────────────────────────────────── -->
   <section class="hero">
     <div class="hero-video" aria-hidden="true">
-      <video autoplay muted loop playsinline preload="none">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/images/posters/hero-bg.jpg">
         <source src="assets/videos/hero-bg.mp4" type="video/mp4">
       </video>
     </div>
@@ -1105,9 +1125,10 @@
       </p>
 
       <div class="hero-ctas">
-        <a href="classes.html" class="btn btn-amber">Book Your Free Class →</a>
+        <a href="classes.html#enroll" class="btn btn-amber">Join the Spring 2027 Waitlist →</a>
         <a href="about.html" class="btn btn-outline-white">Our Story</a>
       </div>
+      <p class="hero-note">First class is always free. No commitment.</p>
       <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-top:1.1rem;">
         <a href="workshops.html" style="font-family:var(--font-body);font-size:0.8rem;font-weight:600;letter-spacing:0.04em;color:rgba(250,246,240,0.75);text-decoration:none;">Adults workshop →</a>
         <span style="color:rgba(250,246,240,0.2);font-size:0.7rem;">·</span>
@@ -1170,7 +1191,7 @@
   <div class="stats-section">
     <div class="stats-inner">
       <div class="stat-item">
-        <div class="stat-number">250<em>+</em></div>
+        <div class="stat-number"><span class="count-up" data-to="250">250</span><em>+</em></div>
         <div class="stat-label">Students taught</div>
       </div>
       <div class="stat-item">
@@ -1182,7 +1203,7 @@
         <div class="stat-label">Ages in our community</div>
       </div>
       <div class="stat-item">
-        <div class="stat-number">10<em>+</em></div>
+        <div class="stat-number"><span class="count-up" data-to="10">10</span><em>+</em></div>
         <div class="stat-label">Wedding parties choreographed</div>
       </div>
     </div>
@@ -1294,7 +1315,7 @@
 
           <div class="session-price-block">
             <div class="session-price">$200</div>
-            <div class="session-price-note">Per session · family discounts available</div>
+            <div class="session-price-note">Per student, per 8-class session · family discounts available</div>
           </div>
 
           <a href="classes.html#enroll" class="btn btn-amber" style="width: 100%; justify-content: center;">Join the Spring Waitlist →</a>
@@ -1391,7 +1412,7 @@
   <section class="instructor-section">
     <div class="instructor-inner">
       <div class="instructor-photo js-fade">
-        <img src="assets/images/Website_Perf/umkc-chakra.jpg" alt="Coach Shiv with KC Bhangra students" loading="lazy">
+        <img width="1220" height="732" src="assets/images/Website_Perf/umkc-chakra.jpg" alt="Coach Shiv with KC Bhangra students" loading="lazy">
         <div class="instructor-badge">
           <div class="instructor-badge-num">20<em style="font-style:normal; color:rgba(15,14,12,0.6)">+</em></div>
           <div class="instructor-badge-label">Years dancing</div>
@@ -1446,11 +1467,11 @@
       </div>
       <div class="merch-products js-reveal">
         <div class="merch-product">
-          <img src="assets/images/logo-transparent.png" alt="KC Bhangra Classic Tee" style="object-fit:contain;padding:1rem;">
+          <img width="600" height="600" src="assets/images/logo-transparent.png" alt="KC Bhangra Classic Tee" style="object-fit:contain;padding:1rem;">
           <div class="merch-product-name">Classic Tee</div>
         </div>
         <div class="merch-product">
-          <img src="assets/images/logo-color-transparent.png" alt="KC Bhangra Sticker" style="object-fit:contain;padding:1rem;">
+          <img width="600" height="600" src="assets/images/logo-color-transparent.png" alt="KC Bhangra Sticker" style="object-fit:contain;padding:1rem;">
           <div class="merch-product-name">Sticker Pack</div>
         </div>
       </div>
@@ -1461,7 +1482,7 @@
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="assets/images/logo-transparent.png" alt="Kansas City Bhangra" style="height:72px;width:auto;margin-bottom:0.75rem;">
+        <img width="600" height="600" src="assets/images/logo-transparent.png" alt="Kansas City Bhangra" style="height:72px;width:auto;margin-bottom:0.75rem;">
         <div class="footer-brand-name">
           <span class="footer-brand-dot"></span>
           Kansas City Bhangra
@@ -1502,6 +1523,7 @@
           <li><a href="classes.html#enroll">Enroll Now</a></li>
           <li><a href="classes.html#enroll">Free Trial Class</a></li>
           <li><a href="classes.html#faq">FAQ</a></li>
+          <li><a href="seniors.html">Seniors Program</a></li>
         </ul>
       </div>
 
@@ -1522,6 +1544,7 @@
           <li><a href="merch.html">Shop Merch</a></li>
           <li><a href="https://instagram.com/kcbhangra" target="_blank">Instagram</a></li>
           <li><a href="https://facebook.com/kcbhangra" target="_blank">Facebook</a></li>
+          <li><a href="mailto:kcbhangra@gmail.com" class="footer-email">kcbhangra@gmail.com</a></li>
         </ul>
       </div>
     </div>
@@ -1622,6 +1645,11 @@
 
     /* ─── GSAP SETUP ──────────────────────────── */
     gsap.registerPlugin(ScrollTrigger);
+    /* Respect reduced motion: every reveal finishes instantly instead of sliding in */
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      gsap.globalTimeline.timeScale(1000);
+      document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+    }
 
     /* Hero entrance */
     const heroTl = gsap.timeline({ delay: 0.15 });
@@ -1634,6 +1662,7 @@
       })
       .to('.hero-sub', { opacity: 1, duration: 0.8, ease: 'power2.out' }, '-=0.4')
       .to('.hero-ctas', { opacity: 1, duration: 0.8, ease: 'power2.out' }, '-=0.5')
+      .to('.hero-note', { opacity: 1, duration: 0.6, ease: 'power2.out' }, '-=0.4')
 
     /* Scroll reveals */
     gsap.utils.toArray('.js-reveal').forEach(el => {
@@ -1679,6 +1708,24 @@
         start: 'top 82%'
       }
     });
+
+    /* Stat count-up. Without JS, or with reduced motion, the final numbers simply show. */
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.count-up').forEach(el => {
+        const to = parseInt(el.dataset.to, 10);
+        const counter = { n: 0 };
+        el.style.display = 'inline-block';
+        el.style.minWidth = String(to).length + 'ch';
+        el.textContent = '0';
+        gsap.to(counter, {
+          n: to,
+          duration: 1.4,
+          ease: 'power2.out',
+          scrollTrigger: { trigger: '.stats-section', start: 'top 82%' },
+          onUpdate: () => { el.textContent = Math.round(counter.n); }
+        });
+      });
+    }
 
     /* Testimonial card stagger */
     gsap.fromTo('.testimonial-card',

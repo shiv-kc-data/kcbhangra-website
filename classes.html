@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <meta property="og:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg">
   <meta property="og:title" content="Classes: Kansas City Bhangra">
   <meta property="og:description" content="Folk Bhangra classes for all levels. Beginners, Intermediate, Advanced, and Adults. Sundays in Olathe, KS. First class free.">
@@ -415,14 +416,95 @@
       .footer-bottom { flex-direction: column; text-align: center; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much do classes cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "$200 per student for an 8-class session. Your first class is a free intro class with no commitment. Nothing is charged online. If you continue, we send payment details to you directly. Families enrolling 3 or more students get family pricing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where and when are classes held?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sunday afternoons at Studio School of Dance, 1375 N Winchester St, Olathe, KS 66061. Spring 2027 starts in April, and we confirm the exact Sunday time before the session starts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to know Punjabi or Bhangra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Our Beginners and Adults tiers are built for people with zero background. You don't need to speak Punjabi, know any moves, or have any dance experience. Just show up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I wear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comfortable clothes you can move in. Athletic wear is fine. No special shoes or dance attire required for your first class. As you progress, we'll let you know if anything traditional is needed for performances."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My child is really young. Can they join?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The minimum age for classes is 5. If your child is younger, fill out the form and select \"my child is under 5\" to share their birthdate. We'll reach out when they're ready."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know which tier is right for us?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When you submit the enrollment form, we'll ask a few questions and help place your student in the right tier. If you're not sure, just select \"Not sure yet\" and we'll figure it out together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can adults with no dance experience really keep up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Adults class is designed for all levels, including complete beginners. Bhangra is high-energy but accessible. The first few sessions build the foundation. Everyone starts somewhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the free intro class?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you want to continue, you enroll for the full session. That covers the remaining 8 classes. No auto-renewals. Each session is a fresh decision."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer discounts for siblings or families?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer family pricing for households enrolling 3 or more students. Contact us through the form or WhatsApp and we'll work out the details."
+      }
+    }
+  ]
+}
+  </script>
+  <script src="assets/analytics.js"></script>
 </head>
 <body>
 
   <!-- ANNOUNCEMENT BAR -->
-  <div style="background:var(--amber);padding:0.6rem 2.5rem;display:flex;align-items:center;justify-content:center;gap:1.5rem;position:fixed;top:0;left:0;right:0;z-index:501;" id="announcement-bar">
-    <p style="font-family:var(--font-body);font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);">Spring 2027 session starts April · Waitlist open</p>
-    <a href="#enroll" style="font-family:var(--font-body);font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--black);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">Join waitlist →</a>
-    <button onclick="document.getElementById('announcement-bar').style.display='none'" style="background:none;border:none;cursor:pointer;color:var(--black);opacity:0.4;font-size:1rem;padding:0;margin-left:0.5rem;line-height:1;" aria-label="Dismiss">✕</button>
+  <div id="announcement-bar">
+    <p><span class="bar-long">Spring 2027 session starts April · Waitlist open</span><span class="bar-short">Spring 2027 waitlist open</span></p>
+    <a href="#enroll">Join waitlist →</a>
+    <button onclick="document.getElementById('announcement-bar').style.display='none'" aria-label="Dismiss">✕</button>
   </div>
 
   <!-- NAV -->
@@ -434,8 +516,7 @@
       <li><a href="workshops.html">Workshops</a></li>
       <li><a href="performances.html">Performances</a></li>
       <li><a href="merch.html">Merch</a></li>
-      <li><a href="seniors.html">Seniors</a></li>
-      <li><a href="#enroll" class="nav-cta">Enroll Free</a></li>
+      <li><a href="#enroll" class="nav-cta">Join Waitlist</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -450,8 +531,7 @@
     <a href="workshops.html" onclick="closeDrawer()">Workshops</a>
     <a href="performances.html" onclick="closeDrawer()">Performances</a>
     <a href="merch.html" onclick="closeDrawer()">Merch</a>
-    <a href="seniors.html" onclick="closeDrawer()">Seniors</a>
-    <a href="#enroll" style="color:var(--amber);" onclick="closeDrawer()">Enroll Free</a>
+    <a href="#enroll" style="color:var(--amber);" onclick="closeDrawer()">Join Waitlist →</a>
   </div>
 
   <!-- PAGE HEADER -->
@@ -487,7 +567,7 @@
         </div>
       </div>
       <div class="trial-cta">
-        <a href="#enroll" class="btn btn-outline-dark">Enroll Free ↓</a>
+        <a href="#enroll" class="btn btn-outline-dark">Join the Waitlist ↓</a>
       </div>
     </div>
   </div>
@@ -522,10 +602,10 @@
       </div>
 
       <!-- REPLACE: Update action with your Formspree form ID -->
-      <form class="enroll-form js-reveal" action="https://formspree.io/f/xbdvblpr" method="POST">
+      <form class="enroll-form js-reveal" action="https://formspree.io/f/xbdvblpr" method="POST" data-ajax data-lead="spring_waitlist" data-contact-either="email,phone">
         <input type="hidden" name="subject" value="KCB LEAD: Free class inquiry">
-        <div class="form-title">Get your free class</div>
-        <div class="form-subtitle">We'll be in touch within 24 hours.</div>
+        <div class="form-title">Join the Spring 2027 waitlist</div>
+        <div class="form-subtitle">Your first class is free. We'll be in touch within 24 hours.</div>
 
         <div class="form-row">
           <div class="form-group">
@@ -533,20 +613,21 @@
             <input type="text" id="fname" name="first_name" placeholder="First name" required>
           </div>
           <div class="form-group">
-            <label for="lname">Last name</label>
-            <input type="text" id="lname" name="last_name" placeholder="Last name" required>
+            <label for="lname">Last name <span style="opacity:0.6;text-transform:none;letter-spacing:0;">(optional)</span></label>
+            <input type="text" id="lname" name="last_name" placeholder="Last name">
           </div>
         </div>
 
         <div class="form-group">
           <label for="email">Email address</label>
-          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
         </div>
 
         <div class="form-group">
           <label for="phone">Phone number</label>
-          <input type="tel" id="phone" name="phone" placeholder="Phone number" pattern="^(\+1[-.\s]?)?\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}$" title="Enter a 10-digit US phone number, e.g. (913) 555-0000" required>
+          <input type="tel" id="phone" name="phone" placeholder="Phone number" pattern="^(\+1[-.\s]?)?\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}$" title="Enter a 10-digit US phone number, e.g. (913) 555-0000" autocomplete="tel">
         </div>
+        <p class="form-hint">Email or phone is fine. Whichever you check more.</p>
 
         <div class="form-group">
           <label for="interest">Who's enrolling?</label>
@@ -602,9 +683,16 @@
         </div>
 
         <div class="form-ctas">
-          <button type="submit" class="btn btn-amber">Send Enrollment Request →</button>
+          <button type="submit" class="btn btn-amber">Join the Waitlist →</button>
         </div>
+        <p class="form-error" role="alert" hidden>That didn't go through. Please try again, or message us on <a href="https://wa.me/16464219634" target="_blank" rel="noopener">WhatsApp</a>.</p>
         <p style="font-family:var(--font-body);font-size:0.75rem;font-weight:300;color:rgba(250,246,240,0.35);margin-top:1rem;line-height:1.6;text-align:center;">Enrolling more than one student? Submit this form once per student. Takes about 60 seconds each.</p>
+        <div class="form-success" hidden>
+          <svg viewBox="0 0 52 52" aria-hidden="true"><circle class="check-ring" cx="26" cy="26" r="24"/><path class="check-mark" d="M15 27l7 7 15-15"/></svg>
+          <h3>You're on the list.</h3>
+          <p>We'll be in touch within 24 hours. Your first class is free.</p>
+          <button type="button" class="form-again" data-form-again>Signing up another student? Add them too →</button>
+        </div>
       </form>
     </div>
   </section>
@@ -613,7 +701,7 @@
   <div style="background:var(--black);padding:4rem 0;">
     <div style="max-width:960px;margin:0 auto;padding:0 2.5rem;">
       <p style="font-family:var(--font-body);font-size:0.68rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:rgba(250,246,240,0.35);margin-bottom:1rem;">See what class looks like</p>
-      <video controls preload="metadata"
+      <video controls preload="none" poster="assets/images/posters/classes-hype.jpg"
         style="width:100%;border-radius:3px;display:block;aspect-ratio:16/9;background:#000;">
         <source src="assets/videos/classes-hype.mp4" type="video/mp4">
       </video>
@@ -722,7 +810,7 @@
             </div>
           </div>
           <div class="session-price">$200</div>
-          <div class="session-price-note">Per student, per session</div>
+          <div class="session-price-note">Per student, per 8-class session</div>
           <div class="session-discount">Family of 3 or more? Contact us for rates.</div>
           <a href="#enroll" class="btn btn-amber" style="width:100%;justify-content:center;">Join the Spring 2027 Waitlist →</a>
         </div>
@@ -836,6 +924,16 @@
       <h2>Things people ask before joining.</h2>
 
       <div class="faq-item">
+        <div class="faq-q">How much do classes cost?<span class="faq-icon">+</span></div>
+        <div class="faq-a">$200 per student for an 8-class session. Your first class is a free intro class with no commitment. Nothing is charged online. If you continue, we send payment details to you directly. Families enrolling 3 or more students get family pricing.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Where and when are classes held?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Sunday afternoons at Studio School of Dance, 1375 N Winchester St, Olathe, KS 66061. Spring 2027 starts in April, and we confirm the exact Sunday time before the session starts.</div>
+      </div>
+
+      <div class="faq-item">
         <div class="faq-q">Do I need to know Punjabi or Bhangra?<span class="faq-icon">+</span></div>
         <div class="faq-a">No. Our Beginners and Adults tiers are built for people with zero background. You don't need to speak Punjabi, know any moves, or have any dance experience. Just show up.</div>
       </div>
@@ -890,6 +988,7 @@
           <a href="https://wa.me/16464219634" target="_blank" rel="noopener">WhatsApp</a>
           <a href="https://instagram.com/kcbhangra" target="_blank" rel="noopener">Instagram</a>
           <a href="https://facebook.com/kcbhangra" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:kcbhangra@gmail.com" class="footer-email">kcbhangra@gmail.com</a>
         </span>
       </div>
     </div>
@@ -926,6 +1025,8 @@
 
   <script>
     gsap.registerPlugin(ScrollTrigger);
+    /* Respect reduced motion: every reveal finishes instantly instead of sliding in */
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.globalTimeline.timeScale(1000);
 
     gsap.utils.toArray('.js-reveal').forEach(el => {
       gsap.fromTo(el, { opacity: 0, y: 44 }, {
@@ -1002,5 +1103,6 @@
     })();
   </script>
 
+  <script src="assets/forms.js" defer></script>
 </body>
 </html>

@@ -32,9 +32,9 @@ var TEMPLATES = {
     body:
       'Thanks for reaching out about classes. Your message came through and ' +
       'Shiv will get back to you personally within 24 hours.\n\n' +
-      'In the meantime: the free intro class is September 6. No experience ' +
-      'needed, nothing to bring, just show up. If you already know you want a ' +
-      'spot, reply to this email and we will hold one for you.\n'
+      'You are on the Spring 2027 waitlist. The session starts in April and ' +
+      'your first class is free. No experience needed, nothing to bring, just ' +
+      'show up. We will confirm the exact Sunday time before the session starts.\n'
   },
   'KCB LEAD: Seniors program': {
     subject: 'Got your message about the seniors program',
@@ -53,6 +53,14 @@ var TEMPLATES = {
       'you have in mind.\n\n' +
       'If your event has a fixed date, reply with it and we will check ' +
       'availability first thing.\n'
+  },
+  'KCB LEAD: Performance booking': {
+    subject: 'Got your performance request',
+    body:
+      'Thanks for thinking of KC Bhangra for your event. Your request came ' +
+      'through and Shiv will be in touch within 48 hours to talk through the ' +
+      'date, set length and details.\n\n' +
+      'If the date is fixed, reply with it and we will check availability first.\n'
   },
   'KCB LEAD: Services inquiry': {
     subject: 'Got your message',

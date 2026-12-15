@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <meta property="og:image" content="https://kcbhangra.com/assets/images/Website_Perf/KC%20Current.jpg">
   <meta property="og:title" content="Contact: Kansas City Bhangra">
   <meta property="og:description" content="Get in touch with Kansas City Bhangra. Classes, workshops, wedding choreography, private lessons.">
@@ -131,12 +132,13 @@
       footer { padding-left: 1.25rem; padding-right: 1.25rem; }
     }
   </style>
+  <script src="assets/analytics.js"></script>
 </head>
 <body>
 
   <!-- ANNOUNCEMENT BAR -->
   <div id="announcement-bar">
-    <p>Spring 2027 session starts April · Waitlist open</p>
+    <p><span class="bar-long">Spring 2027 session starts April · Waitlist open</span><span class="bar-short">Spring 2027 waitlist open</span></p>
     <a href="classes.html#enroll">Join waitlist →</a>
     <button onclick="document.getElementById('announcement-bar').style.display='none'" aria-label="Dismiss">✕</button>
   </div>
@@ -150,8 +152,7 @@
       <li><a href="workshops.html">Workshops</a></li>
       <li><a href="performances.html">Performances</a></li>
       <li><a href="merch.html">Merch</a></li>
-      <li><a href="seniors.html">Seniors</a></li>
-      <li><a href="classes.html#enroll" class="nav-cta">Enroll Free</a></li>
+      <li><a href="classes.html#enroll" class="nav-cta">Join Waitlist</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -166,8 +167,7 @@
     <a href="workshops.html" onclick="closeDrawer()">Workshops</a>
     <a href="performances.html" onclick="closeDrawer()">Performances</a>
     <a href="merch.html" onclick="closeDrawer()">Merch</a>
-    <a href="seniors.html" onclick="closeDrawer()">Seniors</a>
-    <a href="classes.html#enroll" style="color:var(--amber);" onclick="closeDrawer()">Enroll Free</a>
+    <a href="classes.html#enroll" style="color:var(--amber);" onclick="closeDrawer()">Join Waitlist →</a>
   </div>
 
   <!-- MAIN -->
@@ -322,6 +322,7 @@
           <a href="https://wa.me/16464219634" target="_blank" rel="noopener">WhatsApp</a>
           <a href="https://instagram.com/kcbhangra" target="_blank" rel="noopener">Instagram</a>
           <a href="https://facebook.com/kcbhangra" target="_blank" rel="noopener">Facebook</a>
+          <a href="mailto:kcbhangra@gmail.com" class="footer-email">kcbhangra@gmail.com</a>
         </span>
       </div>
     </div>
