@@ -112,9 +112,10 @@ test('analytics stays off until a measurement ID is set', async ({ page }) => {
   expect(gaRequests).toEqual([]);
 });
 
-test('home stats count up to their real values', async ({ page }) => {
+test('home stats show their final values in place, with no count-up', async ({ page }) => {
   await page.goto('/');
-  await page.locator('.stats-section').scrollIntoViewIfNeeded();
-  await expect(page.locator('.count-up[data-to="250"]')).toHaveText('250', { timeout: 5000 });
-  await expect(page.locator('.count-up[data-to="10"]')).toHaveText('10', { timeout: 5000 });
+  await expect(page.locator('.count-up')).toHaveCount(0);
+  const stats = page.locator('.stats-section .stat-number');
+  await expect(stats.nth(0)).toHaveText('250+');
+  await expect(stats.nth(3)).toHaveText('10+');
 });

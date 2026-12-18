@@ -151,7 +151,7 @@ test('home: JSON-LD is valid and has the studio address', async ({ page }) => {
 test('home: Spring session card comes first and links to the waitlist', async ({ page }) => {
   await page.goto('/');
   const first = page.locator('.classes-section .session-card').first();
-  await expect(first).toContainText('Spring Session');
+  await expect(first).toContainText(/Spring session/i);
   await expect(first).toContainText('April 2027');
   await expect(first.locator('a.btn')).toHaveAttribute('href', 'classes.html#enroll');
 });

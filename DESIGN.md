@@ -28,13 +28,14 @@ jobs, or doesn't build trust on the way, doesn't go in.
 
 ## Motion
 
-Keep it to three things:
+Keep it to two things:
 
-1. The staggered hero headline entrance on the home page.
-2. The stat count-up on the home page.
-3. The check mark when a form is sent.
+1. The staggered hero headline entrance on the home page (the one entrance on load).
+2. The check mark when a form is sent.
 
-Plus the existing gentle scroll reveals. No tilt cards, parallax, grain overlays, gooey or confetti
+Stats show their final numbers in place (no count-up), and content shows in place on scroll
+(no fade-and-rise reveals) on the home and classes pages. The venue line under the home hero
+is static, not a ticker. No tilt cards, parallax, grain overlays, gooey or confetti
 effects. Every animation must respect `prefers-reduced-motion` (the pages speed GSAP to instant
 and pause background video when it is set).
 
